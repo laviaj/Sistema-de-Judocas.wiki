@@ -119,6 +119,7 @@
 | Requisitos não-funcionais relacionados |E1-1. Usabilidade <br> E1-2. Confiabilidade |-|
 
 
+![](https://imgur.com/6FybqVU)
 
 
 
