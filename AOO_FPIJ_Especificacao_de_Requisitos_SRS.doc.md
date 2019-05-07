@@ -165,27 +165,3 @@ Este Sistema não demanda grande capacidade de processamento
 
 
 
-|Vol.|Formação acadêmica           |Experiência c/ Latex| Expeiência c/ Markdown|
-|:-:|:----------------------------:|:------------------:|:--------------------:|
-| 1  |Ciência da Computação         |ShareLatex          | Readme/Github|
-|\hline 2  |Engenharia da Computação      |Viu prof. utilizando|-|
-|\hline 3  |Engenheiro elétrico (mestrando)|Utiliza para tudo  |-|
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
