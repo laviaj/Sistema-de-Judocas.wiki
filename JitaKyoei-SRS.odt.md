@@ -1,9 +1,11 @@
-# Sistema para Federação Piauiense de Judô <br> # Especificações de Requisitos do Sistema - SRS
-<br>
+# Sistema para Federação Piauiense de Judô
+
+# Especificações de Requisitos do Sistema - SRS
+
 ## Preparado por Aécio Santos e Wandreson Araújo
-<br> 
+
 ## Preparado para Federação Piauiense de Judô
-<br>
+
 ## Versão 1.0
 
 ## Data: 14/12/2009
